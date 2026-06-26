@@ -1,0 +1,18 @@
+{
+    "1": {
+        "id": 1,
+        "nome": "Copa do Brasil",
+        "fase_atual": "Oitavas de Final",
+        "clubes_vivos": [1, 2],
+        "confrontos_fase": [
+            {"clube_casa": 1, "clube_fora": 2, "gols_casa": null, "gols_fora": null}
+        ]
+    },
+    "2": {
+        "id": 2,
+        "nome": "Copa Libertadores",
+        "fase_atual": "Fase de Grupos",
+        "clubes_vivos": [2],
+        "confrontos_fase": []
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "1": {
+        "clube_id": 1,
+        "nome": "clube1",
+        "reputacao": 500,
+        "saldo_base": 10000,
+        "liga_id": 1,
+        "jogadores_ids": [1]
+    },
+    "2": {
+        "clube_id": 2,
+        "nome": "Clube2",
+        "reputacao": 7500,
+        "saldo_base": 5000000,
+        "liga_id": 1,
+        "jogadores_ids": []
+    },
+    "3": {
+        "clube_id": 3,
+        "nome": "Clube3",
+        "reputacao": 7500,
+        "saldo_base": 5000000,
+        "liga_id": 1,
+        "jogadores_ids": []
+    }
+}

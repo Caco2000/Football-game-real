@@ -1,0 +1,21 @@
+{
+    "1": {
+        "id": 1,
+        "nome": "Liga Principal Brasil",
+        "pais": "Brasil",
+        "clubes_participantes": [1, 2],
+        "rodada_atual": 1,
+        "tabela_classificacao": {
+            "1": {"pontos": 0, "vitorias": 0, "gols_pro": 0, "gols_contra": 0},
+            "2": {"pontos": 0, "vitorias": 0, "gols_pro": 0, "gols_contra": 0}
+        }
+    },
+    "2": {
+        "id": 2,
+        "nome": "Premier League",
+        "pais": "Inglaterra",
+        "clubes_participantes": [],
+        "rodada_atual": 1,
+        "tabela_classificacao": {}
+    }
+}
